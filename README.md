@@ -1,4 +1,4 @@
-# Festi'JS — Festival [SpiderVerse]
+# Festi'JS — Festival [Films et Cinéma]
 
 > Remplissez ce fichier en séance 1. C'est votre premier commit.
 
@@ -19,7 +19,7 @@ _Qui tient quels fichiers ? À revoir toutes les 3-4 séances, en échangeant le
 ## Le festival
 
 - **Thème:** Site web (ou site de festival) avec thème sur les films SPIDERMAN (plus spécifiquement les films d'animation sony style ATSV ITSV)
-- **En une phrase:** Festival, thème des films animés Sony Spiderman
+- **En une phrase:** Festival, thème des films animés Sony Spiderman, **(FINALEMENT J'AI CHANGÉ POUR UN THEME PLUS LARGE LES FILMS...)**
 - **Blind test envisagé :** audio --> Ranking des musiques du film???? / vidéo --> les moments d'animation les plus cools??? — sur quoi ?
 - Nom traduit ou vraie traduction, faux film ou vrai film
 - **PUZZLE:** Puzzle ou on peut faire une rotation des pièce??? les mettre en place pour mettre en ordre des affiches de film
