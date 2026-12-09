@@ -46,3 +46,4 @@ Une ligne par séance. L'historique Git dit *qui* a fait *quoi* ; le journal dit
 | Séance | Ce qu'on a fait | Ce qui bloque |
 |--------|-----------------|---------------|
 | 1      | Trouver thème et activité présente sur le site web             |  rien...              |
+| 2      | Là pour l'instant j'essaie de faire le mini jeu, j'ai choisi de partir sur un quizz cinéma! | rien :)
