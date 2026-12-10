@@ -55,3 +55,149 @@ ul {
 /* --- 5. Points de rupture ----------------------------------------------- */
 /* @media (min-width: 48em) { ... }   tablette */
 /* @media (min-width: 75em) { ... }   grand écran */
+
+/* Les thèmes pour le jeu*/ 
+
+/* J'importe la typo*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #b9b3a9;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 450px;
+  padding: 20px;
+  margin-top: 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.question {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.options {
+  margin-bottom: 20px;
+}
+
+.option {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #428bca;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  margin-right: 10px;
+}
+
+.button:hover {
+  background-color: #3071a9;
+}
+
+.result {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.hide{
+  display: none;
+}
+
+/*STYLE POUR LE PLANNING*/
+
+  /* --- CSS POUR REPRODUIRE LE DESIGN --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcf6f0; /* Beige clair du fond */
+            padding: 20px;
+        }
+
+        /* Zone de titre */
+        h1.planning-titre {
+            text-align: center;
+            background-color: #f8e1cf;
+            padding: 20px;
+            border-radius: 10px;
+            color: #333;
+            margin-bottom: 30px;
+            border-bottom: 4px solid #e67e22; /* Ligne orange */
+        }
+
+        /* Conteneur principal */
+        #planning-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        /* Colonne par jour */
+        .colonne-jour {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        /* Titre du jour (Lundi, Mardi...) */
+        .colonne-jour h2 {
+            text-align: center;
+            background-color: white;
+            padding: 10px;
+            margin: 0 0 10px 0;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Carte de film */
+        .carte-film {
+            background-color: #e67e22; /* Orange vif */
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+            font-size: 0.9rem;
+        }
+
+        .carte-film:hover {
+            transform: scale(1.02); /* Petit effet au survol */
+            background-color: #d35400;
+        }
+
+        .carte-film h3 {
+            margin: 0 0 5px 0;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        .carte-film p {
+            margin: 2px 0;
+            font-size: 0.85rem;
+        }
+
+        .carte-film .heure {
+            font-weight: bold;
+            font-size: 1rem;
+        }

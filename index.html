@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- TODO : remplacez par le nom de votre festival -->
   <title>Festi'JS</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -24,16 +23,26 @@
 
   <main>
     <h1>Votre festival</h1>
-    <!-- TODO séance 2 : hero + section « à la une » -->
-    <!-- TODO séance 7 : les cartes seront générées ici par JavaScript -->
-    <section id="programmation" aria-labelledby="titre-prog">
-      <h2 id="titre-prog">À l'affiche</h2>
-      <div id="liste-evenements"><!-- généré en JS --></div>
-    </section>
+      <section id="programmation" aria-labelledby="titre-prog">
+        <h1 class="planning-titre">Planning</h1>
+          <div id="planning-container"></div>
+        <script src="script.js"></script>
+      </section>
   </main>
 
+
+  <div class="container">
+    <h1>Quiz de films</h1>
+    <div id="quiz"></div>
+    <div id="result" class="result"></div>
+    <button id="submit" class="button">Entrer</button>
+    <button id="retry" class="button hide">Réessayer</button>
+    <button id="showAnswer" class="button hide">Montrer le résultat</button>
+  </div>
+  <script src="js/script.js"></script>
+
   <footer class="site-pied">
-    <p>Projet BUT 2 — <!-- TODO : vos noms --></p>
+    <p>Projet BUT 2 — Luciathe Elicia</p>
   </footer>
 
   <script type="module" src="js/main.js"></script>
