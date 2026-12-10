@@ -1,4 +1,4 @@
-# Festi'JS — Festival [SpiderVerse]
+# Festi'JS — Festival [Films et Cinéma]
 
 > Remplissez ce fichier en séance 1. C'est votre premier commit.
 
@@ -19,8 +19,16 @@ _Qui tient quels fichiers ? À revoir toutes les 3-4 séances, en échangeant le
 ## Le festival
 
 - **Thème:** Site web (ou site de festival) avec thème sur les films SPIDERMAN (plus spécifiquement les films d'animation sony style ATSV ITSV)
+<<<<<<< HEAD
 - **En une phrase:** Festival, thème des films animés Sony Spiderman
 - **Blind test envisagé :** audio --> Ranking des musiques du film???? / vidéo --> les moments d'animation les plus cools??? — sur quoi ? Aussi petite idée sur les musiques du film, blindtest avec des cartes qu'on peut retourner ou alors un questionnaire style swipping, un peu comme le projet de monsieur bouchereau (swipe card)
+=======
+- **En une phrase:** Festival, thème des films animés Sony Spiderman, **(FINALEMENT J'AI CHANGÉ POUR UN THEME PLUS LARGE LES FILMS...)**
+- **Blind test envisagé :** audio --> Ranking des musiques du film???? / vidéo --> les moments d'animation les plus cools??? — sur quoi ?
+- Nom traduit ou vraie traduction, faux film ou vrai film
+- **PUZZLE:** Puzzle ou on peut faire une rotation des pièce??? les mettre en place pour mettre en ordre des affiches de film
+- **MEMO:** Sinon on peut aussi faire un memo avec des personnages de film, exemple, trouver les deux spidermans?
+>>>>>>> f8aefc6ce404c0760eb456a34e631d56fb9ed752
 
 ## Lancer le projet
 
@@ -43,3 +51,4 @@ Une ligne par séance. L'historique Git dit *qui* a fait *quoi* ; le journal dit
 | Séance | Ce qu'on a fait | Ce qui bloque |
 |--------|-----------------|---------------|
 | 1      | Trouver thème et activité présente sur le site web             |  rien...              |
+| 2      | Là pour l'instant j'essaie de faire le mini jeu, j'ai choisi de partir sur un quizz cinéma! | rien :)
