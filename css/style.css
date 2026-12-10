@@ -27,30 +27,70 @@ body {
 }
 
 #logo {
-  width: 80px;
+  width: 165px;
 
 }
 
 .site-entete {
-
     display: flex;
     flex-direction: row;
-    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    padding: 30px;
+    justify-content: space-evenly;
+}
+
+
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+    padding: 10px;
     align-items: center;
 }
 
-ul {
-
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-    padding: 10px;
+li {
+  font-family: "Alan Sans", sans-serif;
+  font-weight: bold;
+  
 }
 
+.texte-festival{
+
+    font-family: system-ui;
+    font-weight: bold;
+    font-style: italic;
+    color: saddlebrown;
+}
 
 /* --- 4. Composants ------------------------------------------------------ */
-/* TODO séance 2 : en-tête, hero, cartes */
 
+/*HERO HEADER*/
+
+body, html {
+    height: 100%;
+}
+
+/* The hero image */
+.hero-image {
+  /* Use "linear-gradient" to add a darken background effect to the image (photographer.jpg). This will make the text easier to read */
+  background-image: url("/img/offre.png");
+
+  /* Set a specific height */
+  height: 100%;
+
+  /* Position and center the image to scale nicely on all screens */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  
+}
+
+main {
+
+  margin: 100px;
+}
 
 /* --- 5. Points de rupture ----------------------------------------------- */
 /* @media (min-width: 48em) { ... }   tablette */
@@ -62,12 +102,6 @@ ul {
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
 
-body {
-  font-family: 'Poppins', sans-serif;
-  background: #b9b3a9;
-  display: flex;
-  justify-content: center;
-}
 
 .container {
   width: 450px;
@@ -125,20 +159,24 @@ h1 {
 
 /*STYLE POUR LE PLANNING*/
 
-  /* --- CSS POUR REPRODUIRE LE DESIGN --- */
+       #programmation {
+    background: #FFE4CC;
+    padding: 50px;
+    border-radius: 20px;
+        }
+
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Poppins', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #fcf6f0; /* Beige clair du fond */
-            padding: 20px;
         }
 
         /* Zone de titre */
         h1.planning-titre {
             text-align: center;
-            background-color: #f8e1cf;
+            background-color: #FFE4CC;
             padding: 20px;
             border-radius: 10px;
-            color: #333;
+            color: #412300;
             margin-bottom: 30px;
             border-bottom: 4px solid #e67e22; /* Ligne orange */
         }
@@ -201,3 +239,4 @@ h1 {
             font-weight: bold;
             font-size: 1rem;
         }
+
