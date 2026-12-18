@@ -118,7 +118,7 @@ ui.render();
 
 const quizData = [
   {
-    question: "Steven Speilberg a réalisé le film ''Avatar'' :",
+    question: "Steven Spielberg a réalisé le film ''Avatar'' :",
     options: ['Vrai','Faux'],
     answer: 'Faux',
   },
@@ -128,7 +128,7 @@ const quizData = [
     answer: 'Vrai',
   },
   {
-    question: "L'histoire du film ''La ligne verte'' se passé en Louisiane :",
+    question: "L'histoire du film ''La ligne verte'' se passe en Louisiane :",
     options: ['Vrai','Faux'],
     answer: 'Vrai',
   },
@@ -158,7 +158,7 @@ const quizData = [
     answer: 'Vrai',
   },
   {
-    question: "L'Exorciste' (1973) est le premier film d'horreur à avoir été nominé à l'Oscar du meilleur film.",
+    question: "L'Exorciste (1973) est le premier film d'horreur à avoir été nominé à l'Oscar du meilleur film.",
     options: ['Vrai','Faux'],
     answer: 'Vrai',
   },
@@ -273,10 +273,11 @@ function showAnswer() {
   for (let i = 0; i < incorrectAnswers.length; i++) {
     incorrectAnswersHtml += `
       <p>
-        <strong>Question:</strong> ${incorrectAnswers[i].question}<br>
+      <br>
+        <strong>Question:</strong> ${incorrectAnswers[i].question}
         <strong>Ta réponse:</strong> ${incorrectAnswers[i].incorrectAnswer}<br>
         <strong>Bonne réponse:</strong> ${incorrectAnswers[i].correctAnswer}
-      </p>
+      </p><br><br>
     `;
   }
 
@@ -286,6 +287,7 @@ function showAnswer() {
     ${incorrectAnswersHtml}
   `;
 }
+
 
 submitButton.addEventListener('click', checkAnswer);
 retryButton.addEventListener('click', retryQuiz);
