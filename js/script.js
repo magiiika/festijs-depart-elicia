@@ -254,6 +254,8 @@ function showQuizEnd() {
   document.getElementById('restartQuiz').addEventListener('click', () => {
     currentIndex = 0;
     score = 0;
+    //randomizing on restart
+    quizData.sort(() => Math.random() - 0.5);
     updateScore();
     deck.innerHTML = '';
     createCard();
@@ -286,8 +288,11 @@ document.querySelectorAll('.feedback-btn').forEach(btn => {
 });
 
 // Start
+//randomizing and spawning cards
+quizData.sort(() => Math.random() - 0.5);
 updateScore();
 createCard();
+
 
 // ==========================================
 // SEAT RESERVATION SYSTEM
