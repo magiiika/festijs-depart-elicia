@@ -142,7 +142,7 @@ html {
 }
 
 .search-container.open .search-input input.search-bar {
-  transform: translateX(0px);
+  transform: translateX(0px); /* fix clipping??*/
 }
 
 /* --- HERO --- */
