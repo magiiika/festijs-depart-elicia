@@ -3,53 +3,243 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Festi'JS</title>
+  <title>Cinétalk - Accueil</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/faviconcinetalk.ico" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  
-  <header class="site-entete">
-    
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="index.html" aria-current="page">Ciné-jeu</a></li>
-        <li><a href="index.html"><img id="logo" src="/img/cinétalk.png" alt="logotype cinétalk"></a></li>
-        <li><a href="planning.html">Billeterie</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <div class="hero-image">
+  <!-- TOP NAV -->
+ <header class="site-entete">
+  <nav class="nav-bar" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a href="#cine-jeu" class="nav-link">Ciné-jeu</a>
+
+      <a href="index.html" class="nav-logo-link">
+        <img id="logo" src="img/cinétalk.png" alt="logotype cinétalk">
+      </a>
+
+      <a href="#reservation" class="nav-link">Billetterie</a>
+
+      <div class="search-container" id="headerSearch">
+        <button class="search-icon-btn" id="searchToggle" aria-label="Ouvrir la recherche">
+          <svg class="search-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5"></circle>
+            <line x1="20" y1="20" x2="15.4" y2="15.4"></line>
+          </svg>
+        </button>
+        <div class="search-input">
+          <input type="search" id="globalSearch" class="search-bar cl-form-control" placeholder="Rechercher un film...">
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+  <!-- HERO BANNER -->
+  <section class="hero-banner">
+    <img src="img/offre.png" alt="Les jeunes au cinéma - Partenariat avec Pathé - 6€ la place étudiante">
+  </section>
+
+  <main class="main-content">
+
+    <!-- FILTER BAR -->
+    <section class="filter-section" aria-label="Filtres de séances">
+      <div class="filter-bar">
+        <select class="filter-select" id="filterJour" aria-label="Choisir un jour">
+          <option value="all">Jour</option>
+          <option value="Lundi">Lundi</option>
+          <option value="Mardi">Mardi</option>
+          <option value="Mercredi">Mercredi</option>
+          <option value="Jeudi">Jeudi</option>
+          <option value="Vendredi">Vendredi</option>
+        </select>
+
+        <select class="filter-select" id="filterHeure" aria-label="Choisir une heure">
+          <option value="all">Heure</option>
+          <option value="12:30">12:30</option>
+          <option value="13:20">13:20</option>
+          <option value="13:50">13:50</option>
+          <option value="14:10">14:10</option>
+          <option value="14:15">14:15</option>
+          <option value="15:30">15:30</option>
+          <option value="16:10">16:10</option>
+          <option value="17:50">17:50</option>
+          <option value="18:00">18:00</option>
+          <option value="19:00">19:00</option>
+          <option value="19:20">19:20</option>
+          <option value="19:45">19:45</option>
+          <option value="20:10">20:10</option>
+          <option value="21:15">21:15</option>
+        </select>
+
+        <input type="search" class="filter-search" id="filterTexte" placeholder="Rechercher un film..." aria-label="Rechercher un film">
+      </div>
+    </section>
+
+    <!-- PLANNING -->
+    <section id="programmation" aria-labelledby="titre-prog">
+      <h1 id="titre-prog" class="planning-titre">Planning</h1>
+      <div id="planning-container"></div>
+    </section>
+
+    <!-- BRAND THINGIE -->
+   
+    <section class="brand-banner">
+      <img src="img/CINETALKBANNER.png" alt="Cinétalk" class="brand-banner-img">
+    </section>
+<!-- ABOUT -->
+    <section class="about-section">
+      <div class="about-text-card">
+        <h2>C'est quoi le Cinétalk?</h2>
+        <p>
+          Chez Cinétalk, notre mission est simple : rendre le grand écran accessible à tous.
+          Parce que nous croyons que la magie du cinéma ne devrait jamais être un luxe.
+        </p>
+        <p>
+          Nous sommes fiers de vous présenter nos offres exclusives, fruit de notre partenariat privilégié avec le groupe Pathé.
+        </p>
+      </div>
+
+      <div class="about-logo-card">
+        <img src="img/logoblanc.png" alt="Cinétalk" class="brand-logo-img">
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SWIPE QUIZ SECTION (Framer style)
+         ========================================== -->
+   <section class="swipe-quiz-section" aria-labelledby="quiz-titre" id="cine-jeu">
+  <h2 id="quiz-titre" class="planning-titre">Ciné-jeux</h2>
+
+  <div class="swipe-card-stage" id="swipeStage">
+    <div class="swipe-board">
+      <div class="swipe-band swipe-band-left" aria-hidden="true">
+        <span>VRAI</span>
+      </div>
+
+      <div class="swipe-band swipe-band-right" aria-hidden="true">
+        <span>FAUX</span>
+      </div>
+
+      <div class="swipe-deck" id="swipeDeck"></div>
+    </div>
+
+    <div class="swipe-controls">
+      <button class="swipe-btn swipe-btn-left" id="btnVrai" aria-label="Répondre Vrai">← VRAI</button>
+      <button class="swipe-btn swipe-btn-right" id="btnFaux" aria-label="Répondre Faux">FAUX →</button>
+    </div>
   </div>
-    <p class="texte-festival">Festival de Films et du Cinéma</p>
 
+  <p class="swipe-score" id="swipeScore">Score : 0 / 10</p>
 
-  <main>
-      <section id="programmation" aria-labelledby="titre-prog">
-        <h1 class="planning-titre">Planning</h1>
-          <div id="planning-container"></div>
-        <script src="script.js"></script>
-      </section>
-  </main>
-
-
-  <div class="container">
-    <h1>Quiz de films</h1>
-    <div id="quiz"></div>
-    <div id="result" class="result"></div>
-    <button id="submit" class="button">Entrer</button>
-    <button id="retry" class="button hide">Réessayer</button>
-    <button id="showAnswer" class="button hide">Montrer le résultat</button>
+  <div class="feedback-card">
+    <h3>Alors vous en pensez quoi?</h3>
+    <div class="feedback-options">
+      <button class="feedback-btn" data-feedback="tres-negatif" aria-label="Très négatif">
+        <span class="face face-red">☹</span>
+        <small>Très négatif</small>
+      </button>
+      <button class="feedback-btn" data-feedback="negatif" aria-label="Négatif">
+        <span class="face face-orange">☹</span>
+        <small>Négatif</small>
+      </button>
+      <button class="feedback-btn" data-feedback="bien" aria-label="Bien">
+        <span class="face face-green">☺</span>
+        <small>Bien</small>
+      </button>
+      <button class="feedback-btn" data-feedback="excellent" aria-label="Excellent">
+        <span class="face face-green-light">☺</span>
+        <small>Excellent</small>
+      </button>
+    </div>
   </div>
-  <script src="js/script.js"></script>
+</section>
 
+<!-- ==========================================
+     SEAT RESERVATION SECTION
+     ========================================== -->
+<section class="reservation-section" id="reservation" aria-labelledby="res-titre">
+  <h2 id="res-titre" class="planning-titre">Réserver une séance</h2>
+
+  <div class="reservation-card">
+    <!-- Step 1: Choose film & session -->
+    <div class="res-header">
+      <label for="resFilm" class="res-label">Film & séance</label>
+      <select id="resFilm" class="res-select" aria-label="Choisir un film"></select>
+    </div>
+
+    <!-- Step 2: Screen indicator -->
+    <div class="res-screen">
+      <span>ÉCRAN</span>
+    </div>
+
+    <!-- Step 3: Seat map -->
+    <div class="res-seat-map" id="seatMap" role="group" aria-label="Plan de salle"></div>
+
+    <!-- Step 4: Legend -->
+    <div class="res-legend">
+      <span class="legend-item"><span class="legend-box free"></span> Libre</span>
+      <span class="legend-item"><span class="legend-box selected"></span> Sélectionnée</span>
+      <span class="legend-item"><span class="legend-box occupied"></span> Occupée</span>
+    </div>
+
+    <!-- Step 5: Summary -->
+    <div class="res-summary">
+      <div class="res-summary-text">
+        <p><strong>Places :</strong> <span id="resSeatsCount">0</span></p>
+        <p><strong>Total :</strong> <span id="resTotal">0 €</span></p>
+      </div>
+      <button id="resConfirm" class="button" disabled>Réserver</button>
+    </div>
+
+    <!-- Step 6: Booking confirmation message -->
+    <div id="resConfirmation" class="res-confirmation hide" aria-live="polite"></div>
+  </div>
+</section>
+
+
+</main>
+
+  <!-- FOOTER -->
   <footer class="site-pied">
-    <p>Projet BUT 2 — Luciathe Elicia</p>
+    <div class="footer-left">
+      <ul class="footer-links">
+        <li><a href="#">Cookies</a></li>
+        <li><a href="#">Contactez-nous</a></li>
+        <li><a href="#">Politiques de confidentialité</a></li>
+      </ul>
+
+      <div class="footer-socials">
+        <!-- Instagram (real logo) -->
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+        <!-- TikTok (real logo) -->
+        <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/>
+          </svg>
+        </a>
+        <!-- Email -->
+        <a href="mailto:contact@cinetalk.fr" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-right">
+      <img src="img/cinétalk.png" alt="Cinétalk" class="footer-logo">
+    </div>
   </footer>
 
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/script.js"></script>
 </body>
 </html>
