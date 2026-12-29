@@ -15,8 +15,7 @@
 
 _Qui tient quels fichiers ? À revoir toutes les 3-4 séances, en échangeant les rôles._
 
-- **Elicia1 →**C'est moi
-- **Elicia2 →**Haha encore moi
+- **Elicia →**C'est moi
 
 ![Alt text](/img/CINETALKBANNER.png)
 
