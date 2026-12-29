@@ -2,7 +2,7 @@
 
 # Festi'JS — Festival [Films et Cinéma]
 
-> Remplissez ce fichier en séance 1. C'est votre premier commit.
+> Le projet, **Cinétalk**, un site de réservation de films, ludique, avec une identité visuelle orange bleue et blanche, tout en restant pédagogique avec des jeux interactifs. Lors de ce projet, j'ai notamment pu travailler en JS, CSS et HTML
 
 ## Le binôme
 
