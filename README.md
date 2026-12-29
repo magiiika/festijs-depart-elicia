@@ -24,7 +24,7 @@ _Qui tient quels fichiers ? À revoir toutes les 3-4 séances, en échangeant le
 ## Le festival
 
 - **Thème:** Site web (ou site de festival) avec thème sur les films SPIDERMAN (plus spécifiquement les films d'animation sony style ATSV ITSV)
-- **En une phrase:** Festival, thème des films animés Sony Spiderman
+- **En une phrase:** Festival, thème centré sur les films / cinéma
 - **Blind test envisagé :** audio --> Ranking des musiques du film???? / vidéo --> les moments d'animation les plus cools??? — sur quoi ? Aussi petite idée sur les musiques du film, blindtest avec des cartes qu'on peut retourner ou alors un questionnaire style swipping, un peu comme le projet de monsieur bouchereau (swipe card)
 - **En une phrase:** Festival, thème des films animés Sony Spiderman, **(FINALEMENT J'AI CHANGÉ POUR UN THEME PLUS LARGE LES FILMS...)**
 - **Blind test envisagé :** audio --> Ranking des musiques du film???? / vidéo --> les moments d'animation les plus cools??? — sur quoi ?
