@@ -1,4 +1,4 @@
-![Alt text](img/cinétalk.png)
+![Alt text](/img/photo-1640127249305-793865c2efe1.avif)
 
 # Festi'JS — Festival [Films et Cinéma]
 
