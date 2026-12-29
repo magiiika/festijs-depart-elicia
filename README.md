@@ -47,6 +47,8 @@ data/evenements.js  les données du festival
 assets/             images, sons, vidéos
 ```
 
+![Alt text](/img/offre.png)
+
 ## Journal de bord
 
 Une ligne par séance. L'historique Git dit *qui* a fait *quoi* ; le journal dit *pourquoi*, et où vous en êtes.
