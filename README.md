@@ -4,7 +4,7 @@
 
 > Le projet, **Cinétalk**, un site de réservation de films, ludique, avec une identité visuelle orange bleue et blanche, tout en restant pédagogique avec des jeux interactifs. Lors de ce projet, j'ai notamment pu travailler en JS, CSS et HTML
 
-images -> https://unsplash.com/fr/@raimus
+images utilisées --> https://unsplash.com/fr/@raimus
 
 ## Le binôme
 
