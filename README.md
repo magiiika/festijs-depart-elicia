@@ -20,7 +20,7 @@ _Qui tient quels fichiers ? À revoir toutes les 3-4 séances, en échangeant le
 ![Alt text](/img/CINETALKBANNER.png)
 
 
-## Le festival
+# Le festival
 
 - **Thème:** Site web (ou site de festival) avec thème sur les films SPIDERMAN (plus spécifiquement les films d'animation sony style ATSV ITSV)
 - **En une phrase:** Festival, thème centré sur les films / cinéma
@@ -30,7 +30,7 @@ _Qui tient quels fichiers ? À revoir toutes les 3-4 séances, en échangeant le
 
 Ouvrir `index.html` avec un serveur local (extension Live Server de VS Code)
 
-## Arborescence
+### Arborescence
 
 ```
 index.html          page d'accueil
@@ -42,7 +42,7 @@ assets/             images, sons, vidéos
 
 ![Alt text](/img/offre.png)
 
-## Journal de bord
+#### Journal de bord
 
 Une ligne par séance. L'historique Git dit *qui* a fait *quoi* ; le journal dit *pourquoi*, et où vous en êtes.
 
