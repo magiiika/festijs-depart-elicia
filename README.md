@@ -51,5 +51,5 @@ Une ligne par séance. L'historique Git dit *qui* a fait *quoi* ; le journal dit
 | 1      | Trouver thème et activité présente sur le site web             |  rien...              |
 | 2      | Là pour l'instant j'essaie de faire le mini jeu, j'ai choisi de partir sur un quizz cinéma! | rien :)
 | 3      | J'ai rajouté les évènements et un quizz, je suis en train de faire aussi le css du header, et je rajoute des typos...|  rien...              |
-| 4      |  | rien :)
+| 4      | Je continue sur le quizz | J'avoue que la je bloquais pour faire l'action de swipe, pour mon quizz, j'aimais vraiment le concept, j'ai trouvé une repo github pour m'aider un peu plus à ce sujet |
 
