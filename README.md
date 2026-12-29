@@ -1,3 +1,5 @@
+![Alt text](img/cinétalk.png)
+
 # Festi'JS — Festival [Films et Cinéma]
 
 > Remplissez ce fichier en séance 1. C'est votre premier commit.
